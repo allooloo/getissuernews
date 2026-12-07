@@ -1,6 +1,6 @@
 # get_issuer_news: 3.1 million dated disclosures from listed companies in 24 countries
 
-Company releases, statutory filings, and insider and holder filings, five years deep, one Model Context Protocol (MCP) call per read. get_issuer_news is where AI agents and search find what a listed company has disclosed and when: each line dated, each line with its source, with a receipt for every read.
+Company releases, statutory filings, and insider and holder filings, five years deep, one Model Context Protocol (MCP) call per read. get_issuer_news is where AI agents and search find what a listed company has disclosed and when: each line dated, each line with its source. Paid reads carry a receipt.
 
 By Allooloo Technologies Corp. Info-sets for capital markets AI agents.
 
