@@ -1,0 +1,12 @@
+{
+ "jsonrpc": "2.0",
+ "id": 1,
+ "method": "tools/call",
+ "params": {
+  "name": "list_filings",
+  "arguments": {
+   "issuer": "uk:ch:04366849",
+   "limit": 5
+  }
+ }
+}

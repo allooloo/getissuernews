@@ -1,0 +1,47 @@
+{
+ "query": "Shell",
+ "market": "UK",
+ "count": 2,
+ "issuers": [
+  {
+   "issuer_key": "uk:ch:04366849",
+   "market": "UK",
+   "name": "SHELL PLC",
+   "tickers": [
+    {
+     "ticker": "SHEL",
+     "exchange": "LSE Main Market"
+    }
+   ],
+   "status": "listed",
+   "claim_status": "listed",
+   "identifiers": {
+    "companies_house_number": "04366849",
+    "isin": "GB00BP6MXD84",
+    "lei": "21380068P1DRHMJ8KU70"
+   },
+   "updated_at": "2026-10-21T10:40:02.898588Z"
+  },
+  {
+   "issuer_key": "uk:ch:05267512",
+   "market": "UK",
+   "name": "QUADRISE PLC",
+   "tickers": [
+    {
+     "ticker": "QED",
+     "exchange": "AIM"
+    }
+   ],
+   "status": "listed",
+   "claim_status": "listed",
+   "identifiers": {
+    "companies_house_number": "05267512",
+    "isin": "GB00B11DDB67",
+    "lei": "213800HN2ETG5476U328"
+   },
+   "updated_at": "2026-10-21T10:40:02.898588Z"
+  }
+ ],
+ "note": null,
+ "notice": "Artificial intelligence (AI) makes mistakes; Allooloo reads filings, it does not vouch for issuers. Nothing here is investment advice."
+}

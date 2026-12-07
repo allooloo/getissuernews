@@ -1,0 +1,13 @@
+{
+ "jsonrpc": "2.0",
+ "id": 1,
+ "method": "tools/call",
+ "params": {
+  "name": "resolve_issuer",
+  "arguments": {
+   "query": "Shell",
+   "market": "UK",
+   "limit": 3
+  }
+ }
+}

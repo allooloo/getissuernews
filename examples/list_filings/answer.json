@@ -1,0 +1,85 @@
+{
+ "issuer_key": "uk:ch:04366849",
+ "since": null,
+ "type": null,
+ "counts": {
+  "filing": 155
+ },
+ "returned": 5,
+ "rows": [
+  {
+   "id": "2006f59833c8d840768a336ad87082d0",
+   "issuer_key": "uk:ch:04366849",
+   "type": "filing",
+   "date": "2026-12-04",
+   "title": "Transaction in Own Shares"
+  },
+  {
+   "id": "e5df25aa9645f557c50ec9a2fe9e577a",
+   "issuer_key": "uk:ch:04366849",
+   "type": "filing",
+   "date": "2026-12-03",
+   "title": "Transaction in Own Shares"
+  },
+  {
+   "id": "7135dfcb07d17b7c3c9e3aa1db0fb8ac",
+   "issuer_key": "uk:ch:04366849",
+   "type": "filing",
+   "date": "2026-12-02",
+   "title": "Transaction in Own Shares"
+  },
+  {
+   "id": "55693549d17e0e90ded59130a9740af5",
+   "issuer_key": "uk:ch:04366849",
+   "type": "filing",
+   "date": "2026-12-01",
+   "title": "Transaction in Own Shares"
+  },
+  {
+   "id": "d2e03612503316d78807424af2970471",
+   "issuer_key": "uk:ch:04366849",
+   "type": "filing",
+   "date": "2026-12-01",
+   "title": "Voting Rights and Capital"
+  }
+ ],
+ "notice": "Artificial intelligence (AI) makes mistakes; Allooloo reads filings, it does not vouch for issuers. Nothing here is investment advice.",
+ "payment_required": {
+  "x402Version": 2,
+  "resource": {
+   "url": "https://mcp.getissuernews.ai/mcp",
+   "description": "Issuer News — one signed news row, or the signed delta for an issuer since your last read, with the source page on every row (US, UK, Canada). One cent inside the call.",
+   "mimeType": "application/json"
+  },
+  "accepts": [
+   {
+    "scheme": "exact",
+    "network": "eip155:8453",
+    "amount": "10000",
+    "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+    "maxTimeoutSeconds": 60,
+    "extra": {
+     "assetTransferMethod": "eip3009",
+     "name": "USD Coin",
+     "version": "2"
+    }
+   },
+   {
+    "scheme": "exact",
+    "network": "eip155:8453",
+    "amount": "10000",
+    "asset": "0xB2000000000000000000002fEb517dFeC7415344",
+    "maxTimeoutSeconds": 60,
+    "extra": {
+     "assetTransferMethod": "permit2",
+     "name": "OpenUSD",
+     "version": "1",
+     "eip2612GasSponsoring": true
+    }
+   }
+  ],
+  "extensions": {},
+  "how": "retry this call with a PAYMENT-SIGNATURE header (x402 v2) against these terms; the receive address is in the 402 payload on https://mcp.getissuernews.ai/api",
+  "paid_door": "https://x402.a2a-amn.ai/mcp"
+ }
+}

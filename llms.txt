@@ -1,0 +1,41 @@
+# AI-Agent-ready capital markets disclosure news per issuer — Allooloo
+Dated disclosure news for each listed company, each line with its source. AI-ready data for capital markets AI agents. Sourced, dated and signed. PayGo on x402, per call.
+Calls: resolve_issuer, get_issuer, list_filings, get_delta, get_row, claim_row, create_order_intent, log_audit
+MCP: https://mcp.getissuernews.ai/mcp
+Company: Allooloo Technologies Corp. — https://allooloo.io/llms.txt
+Markets: 34 countries. Roster: https://mcp.getissuer.ai/nodes.json (call list_nodes).
+Payment: PayGo on x402, per call. x402 v2, scheme exact, on Base (eip155:8453). Ask for the offer with the header x402-pay: 1 (or ?x402=1 on GET); pay with the PAYMENT-SIGNATURE header on the same call. Price list: https://allooloo.ai/x402/pricing.json
+Receipts: rco-records.ai — https://mcp.rco-records.ai/mcp
+Machine files: /llms.txt /llms-full.txt /facts.json /.well-known/agent-card.json /.well-known/mcp.json /.well-known/ai-catalog.json /.well-known/jwks.json /.well-known/security.txt
+Contact: Matthew Keddy, CEO · mk@allooloo.io · +1 647 237 7744
+Location: Vancouver, Canada · London, UK
+Statement version: 1.3.0
+
+## The record, live
+Company-issued disclosures on record 3,157,337 · companies 13,940 · markets live 24 · years held 2021–2026 (read 2026-12-07T04:23:50+00:00)
+By class: company releases 1,196,782 · statutory filings 1,597,520 · insider and holder filings 363,040 (the page set of 2026-12-06). Company-issued disclosures only. Third-party items are not on the record.
+Markets:
+- Hong Kong (hk): 814,148 disclosures · 2,795 companies · 2021–2026 · sources — · drop 2026-12-04 · https://hk.getissuer.ai/
+- Australia (au): 565,983 disclosures · 1,784 companies · 2021–2026 · sources connectonline.asic.gov.au · drop 2026-12-04 · https://au.getissuer.ai/
+- United Kingdom (uk): 496,928 disclosures · 1,229 companies · 2021–2026 · sources London Stock Exchange RNS, Companies House, EQS News (RNS service) · drop 2026-12-04 · https://uk.getissuer.ai/
+- Brazil (br): 281,600 disclosures · 490 companies · 2021–2026 · sources CVM, B3 · drop 2026-12-04 · https://br.getissuer.ai/
+- Japan (jp): 163,319 disclosures · 3,708 companies · 2021–2026 · sources EDINET (Japan FSA) · drop 2026-12-04 · https://jp.getissuer.ai/
+- France (fr): 160,133 disclosures · 543 companies · 2021–2026 · sources AMF BDIF, Euronext · drop 2026-12-04 · https://fr.getissuer.ai/
+- Sweden (se): 134,599 disclosures · 698 companies · 2021–2026 · sources Nasdaq Nordic company news · drop 2026-12-04 · https://se.getissuer.ai/
+- Poland (pl): 90,096 disclosures · 398 companies · 2021–2026 · sources GPW (ESPI/EBI) · drop 2026-12-04 · https://pl.getissuer.ai/
+- Norway (no): 86,764 disclosures · 287 companies · 2021–2026 · sources Oslo Børs NewsWeb · drop 2026-12-04 · https://no.getissuer.ai/
+- Finland (fi): 78,879 disclosures · 194 companies · 2021–2026 · sources Nasdaq Nordic company news · drop 2026-12-04 · https://fi.getissuer.ai/
+- Mexico (mx): 58,047 disclosures · 146 companies · 2021–2026 · sources — · drop 2026-12-04 · https://mx.getissuer.ai/
+- Italy (it): 55,571 disclosures · 273 companies · 2021–2026 · sources eMarket Storage, 1Info · drop 2026-12-04 · https://it.getissuer.ai/
+- Denmark (dk): 30,878 disclosures · 139 companies · 2021–2026 · sources Nasdaq Nordic company news · drop 2026-12-04 · https://dk.getissuer.ai/
+- Greece (gr): 29,830 disclosures · 147 companies · 2021–2026 · sources Euronext Athens · drop 2026-12-04 · https://gr.getissuer.ai/
+- Spain (es): 23,074 disclosures · 124 companies · 2021–2026 · sources CNMV · drop 2026-12-04 · https://es.getissuer.ai/
+- Ireland (ie): 15,921 disclosures · 22 companies · 2021–2026 · sources Euronext Dublin · drop 2026-12-04 · https://ie.getissuer.ai/
+- Portugal (pt): 15,215 disclosures · 46 companies · 2021–2026 · sources CMVM · drop 2026-12-04 · https://pt.getissuer.ai/
+- United Arab Emirates (ae): 14,193 disclosures · 65 companies · 2021–2026 · sources Dubai Financial Market · drop 2026-12-04 · https://ae.getissuer.ai/
+- Belgium (be): 14,052 disclosures · 109 companies · 2021–2026 · sources FSMA · drop 2026-12-04 · https://be.getissuer.ai/
+- Austria (at): 12,192 disclosures · 59 companies · 2021–2026 · sources OeKB · drop 2026-12-04 · https://at.getissuer.ai/
+- Singapore (sg): 7,190 disclosures · 558 companies · 2021–2026 · sources SGXNet, ACRA BizFile · drop 2026-12-04 · https://sg.getissuer.ai/
+- Netherlands (nl): 6,449 disclosures · 84 companies · 2021–2026 · sources AFM, Euronext · drop 2026-12-04 · https://nl.getissuer.ai/
+- Luxembourg (lu): 1,698 disclosures · 11 companies · 2021–2026 · sources Luxembourg Stock Exchange · drop 2026-12-04 · https://lu.getissuer.ai/
+- Czech Republic (cz): 578 disclosures · 31 companies · 2021–2026 · sources Prague Stock Exchange · drop 2026-12-04 · https://cz.getissuer.ai/
